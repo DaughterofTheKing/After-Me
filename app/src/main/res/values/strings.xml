@@ -1,3 +1,30 @@
 <resources>
     <string name="app_name">After Me</string>
+    <string name="information_title">My Information</string>
+    <string name="emergency_title">Emergency Instructions</string>
+    <string name="information_hint">Enter important details or where to find your records</string>
+    <string name="emergency_hint">Enter the steps someone should take in an emergency</string>
+    <string name="save_notes">Save</string>
+    <string name="notes_saved">Saved on this device</string>
+    <string name="saved_contacts">Saved contacts</string>
+    <string name="no_contacts">No contacts saved yet.</string>
+    <string name="contact_saved">Contact saved.</string>
+    <string name="contact_duplicate">This contact is already saved.</string>
+    <string name="contact_missing_fields">Enter a name, relationship, and phone number.</string>
+    <string name="contact_save_error">Could not save the contact. Please try again.</string>
+    <string name="contacts_load_error">Could not load saved contacts.</string>
+    <string name="emergency_card_summary">Write the first step, who can help, and where to meet.</string>
+    <string name="emergency_first_action">What to do first</string>
+    <string name="emergency_contact">Who to contact</string>
+    <string name="emergency_destination">Where to go</string>
+    <string name="meeting_sketch">Meeting point sketch</string>
+    <string name="meeting_sketch_help">Tap the sketch to mark a spot. Add an address or entrance above for directions.</string>
+    <string name="meeting_sketch_description">Illustration of a path to a meeting point</string>
+    <string name="use_my_location">Use my location</string>
+    <string name="clear_location">Remove coordinates</string>
+    <string name="location_access_denied">Location access was declined. You can enter the meeting place manually.</string>
+    <string name="location_lookup">Getting your location…</string>
+    <string name="location_unavailable">Could not get a location. Check device location settings or enter the meeting place manually.</string>
+    <string name="location_coordinates">Coordinates (estimated accuracy %1$d m)\n%2$.5f, %3$.5f</string>
+    <string name="save_confirmation_sound">Play a sound after saving</string>
 </resources>

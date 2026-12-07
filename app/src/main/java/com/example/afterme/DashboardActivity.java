@@ -19,6 +19,10 @@ public class DashboardActivity extends AppCompatActivity {
         findViewById(R.id.btnTrustedContacts).setOnClickListener(v -> {
             startActivity(new Intent(DashboardActivity.this, TrustedContactsActivity.class));
         });
+        findViewById(R.id.btnMyInformation).setOnClickListener(v ->
+                startActivity(new Intent(this, PersonalNotesActivity.class)));
+        findViewById(R.id.btnEmergencyInstructions).setOnClickListener(v ->
+                startActivity(new Intent(this, EmergencyInstructionsActivity.class)));
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);

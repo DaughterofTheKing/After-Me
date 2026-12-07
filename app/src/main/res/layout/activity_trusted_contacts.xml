@@ -64,10 +64,24 @@
             android:id="@+id/textContactStatus"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text=""
+            android:accessibilityLiveRegion="polite"
             android:textSize="15sp"
             android:gravity="center"
             android:layout_marginTop="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:accessibilityHeading="true"
+            android:text="@string/saved_contacts"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/textSavedContacts"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textIsSelectable="true" />
 
     </LinearLayout>
 </ScrollView>
