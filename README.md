@@ -2,77 +2,48 @@
 
 **Developer:** Houda Bazzi  
 **Course:** COM437 Mobile Application Development  
-**Project Status:** Week 5 – Android App Development in Progress
+**Project status:** Version 1.1 final course prototype
 
-## Project Overview
+## Project Description
 
-After Me is an Android application designed to help individuals organize essential information, trusted contacts, and emergency instructions so loved ones know what steps to take when needed.
+After Me helps people organize essential information, trusted contacts, and emergency instructions so a loved one knows what to do when help is needed.
 
-The goal is to provide practical, task-based guidance during emergencies or other situations when someone cannot manage their responsibilities independently.
+## Problem Addressed
 
-## Business Problem
+Important details can be scattered across documents, accounts, and devices. During an emergency, a trusted person may spend time looking for records or deciding whom to call. After Me puts the first action, contact, and meeting place together in one plan.
 
-Important personal information and instructions are often scattered across documents, accounts, and devices. When an emergency occurs, trusted individuals may not know where to begin or which actions to prioritize.
+## Platform
 
-After Me aims to make this process easier by organizing information around specific needs and next steps.
+After Me is an Android app built in Android Studio using Java and XML. Version 1.1 was tested on an Android emulator.
 
-## Development Tools
+- [Download After Me 1.1 for Android](https://github.com/DaughterofTheKing/After-Me/releases/download/v1.1/After-Me-1.1.apk)
+- [Release notes and Android Studio source ZIP](https://github.com/DaughterofTheKing/After-Me/releases/tag/v1.1)
 
-- Android Studio
-- Java
-- XML layouts
-- Android Emulator
-- GitHub for version control and project documentation
+## Front-End and Back-End Support
 
-## Week 2 Development Progress
+The front end uses XML layouts and Java activities for the welcome screen, dashboard, and forms. A custom Android Canvas view draws the meeting-point sketch and responds to taps. Android's location service supplies coordinates when the user taps **Use my location** and grants permission. A bundled sound can play after saving.
 
-- Created the Android Studio project using Java and XML.
-- Built a welcome screen with a Get Started button.
-- Implemented navigation from the welcome screen to the dashboard.
-- Created a dashboard with three sections: My Information, Trusted Contacts, and Emergency Instructions.
-- Successfully built and tested the application using an Android emulator.
+The app stores trusted contacts locally using Room and saves notes and emergency plan details with SharedPreferences. This course prototype is intended for sample data.
 
-The dashboard was initially developed with placeholder sections. Development has since progressed to include initial trusted contacts functionality and Room database integration, while other sections remain under development.
+## Functionality
 
-## Planned Features
+| Screen | What users can do |
+| --- | --- |
+| My Information | Save a note about important details or where to find records. |
+| Trusted Contacts | Save a name, relationship, and phone number. Repeated submissions of an identical contact are blocked. |
+| Emergency Instructions | Record what to do first, who to contact, and where to go. Tap the sketch to mark a meeting point, optionally capture device coordinates, and enable a save chime. |
 
-- Organize essential personal information.
-- Maintain a list of trusted contacts.
-- Provide task-based emergency instructions.
-- Explore secure storage and appropriate access controls for sensitive information.
+Emulator testing confirmed that the emergency fields, captured coordinates, sketch marker, and sound preference persisted after returning to the dashboard and reopening the screen. The chime played on save with the option enabled. The app also displayed a manual-entry message when a location fix was unavailable.
 
-## Next Steps
+## Design and Wireframes
 
-- Develop the dashboard sections and their navigation.
-- Design forms for entering and managing information.
-- Evaluate secure data storage options.
-- Continue testing and documenting development progress.
+The welcome screen opens a dashboard with three sections. Each section has a dedicated form for the information the user wants to save. Emergency Instructions groups the first action, contact, and destination above the meeting-point sketch so users can read the plan in order.
 
-## Project Documentation
+- [Project outline and design documentation](https://github.com/DaughterofTheKing/After-Me/wiki/After-Me---Project-Outline)
+- [Week 7 location-based services and networking](https://github.com/DaughterofTheKing/After-Me/wiki/Week-7-%E2%80%90-Location%E2%80%90Based-Services-and-Networking-in-After-Me)
 
-The GitHub Wiki contains the project outline and development planning information. It will be updated as development progresses.
+## Development Changelog
 
-## Current Status
-
-After Me is currently in Week 5 of development. The Android project includes initial trusted contacts functionality and Room database integration for local data storage. Development and testing are ongoing, with additional features and improvements planned.
-
-The application remains a prototype and is not yet ready for storing real personal or emergency information.
-
-## Development Progress / Changelog
-
-### Week 2 – Initial Setup
-- Created the Android Studio project using Java and XML.
-- Established the GitHub repository, README, and project Wiki.
-- Developed the initial application screen.
-
-### Weeks 3–5 – Development Progress
-- Expanded the Android application beyond its initial screen.
-- Added initial trusted contacts functionality.
-- Integrated Room for local database storage.
-- Committed and pushed the Android project to GitHub.
-
-### Planned Development
-- Continue building and refining application screens and navigation.
-- Improve forms for entering and managing information.
-- Test data storage, retrieval, and application behavior.
-- Evaluate security and access controls for sensitive information.
+- **Week 2** — Created the Android Studio project, welcome screen, dashboard navigation, repository, and Wiki.
+- **Weeks 3–5** — Added the trusted contacts form and integrated Room for local storage.
+- **Final release** — Added local notes, contact validation, and structured emergency instructions with an interactive sketch, optional location capture, and a save chime. Built and tested version 1.1 on the emulator.
