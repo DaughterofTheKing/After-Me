@@ -39,7 +39,7 @@ Emulator testing confirmed that the emergency fields, captured coordinates, sket
 
 The welcome screen opens a dashboard with three sections. Each section has a dedicated form for the information the user wants to save. Emergency Instructions groups the first action, contact, and destination above the meeting-point sketch so users can read the plan in order.
 
-- [Project outline and design documentation](https://github.com/DaughterofTheKing/After-Me/wiki/After-Me---Project-Outline)
+- [Project outline and design documentation](https://github.com/DaughterofTheKing/After-Me/wiki/After-Me-%E2%80%90-Project-Outline)
 - [Week 7 location-based services and networking](https://github.com/DaughterofTheKing/After-Me/wiki/Week-7-%E2%80%90-Location%E2%80%90Based-Services-and-Networking-in-After-Me)
 
 ## Development Changelog
